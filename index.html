@@ -1,3 +1,21 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>bitch</title><link rel="stylesheet" href="white.css"></head><body>
-<button id="gate"><span>✧</span> click to open ...</button>
-<div id="desktop" hidden><header><img src="banner.webp" alt="Angel banner"><h1>bitch</h1></header><div class="layout"><aside><strong>✧ Navigation</strong><a href="#home">⌂ Home</a><a href="#about">♡ About</a><a href="#links">↗ Social links</a><a href="#music">♫ Music</a></aside><main><section id="home"><img class="avatar" src="avatar.webp" alt="Profile"><h2 id="name"></h2><p id="bio"></p></section><section id="about"><h3>✦ About</h3><p id="aboutText"></p></section><section id="links"><h3>↗ Social links</h3><div id="social"></div></section><section id="music"><h3>♫ Now playing</h3><p id="songTitle"></p><audio id="audio" controls loop preload="none"></audio></section></main></div></div><script src="config.js"></script><script src="white.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>welcome to profile mother fucker</title><link rel="stylesheet" href="white.css"></head><body>
+<button id="gate"><span>⛤</span> click to screen mf ...</button>
+<div id="desktop" hidden><header><img src="banner.webp" alt=""><h1 id="bannerName">bitch</h1></header>
+<main><section id="home"><img class="avatar" src="avatar.webp" alt="Profile"><div><small>PERSONAL PROFILE</small><h2 id="name"></h2><p id="bio"></p></div></section>
+<section id="about"><h3>⛤ &nbsp; About</h3><p id="aboutText"></p></section>
+<section id="links"><h3>↗ &nbsp; Social links</h3><div id="social"></div></section></main></div>
+<audio id="audio" loop preload="none"></audio><script src="config.js"></script><script>
+const $=id=>document.getElementById(id);
+$('name').textContent=profile.name;$('bannerName').textContent=profile.name;$('bio').textContent=profile.bio;$('aboutText').textContent=profile.about;
+document.title=profile.name;
+for(const link of profile.links){
+const a=document.createElement('a');a.href=link.url;a.target='_blank';a.rel='noopener noreferrer';
+const paths={
+GitHub:'M2 4h3v-2h3v2h8v-2h3v2h3v12h-3v3h-4v3h-6v-3H5v-3H2z M6 9v4h3V9z M15 9v4h3V9z',
+Roblox:'M5 2l17 3-3 17-17-3z M9 9l-1 6 6 1 1-6z',
+TikTok:'M12 2h5v4h4v5h-5v-2h-1v9h-3v3H5v-3H2v-6h3V9h5v5H7v3h5z',
+Discord:'M4 5h5v2h6V5h5v3h2v10h-4v2h-3v-3H9v3H6v-2H2V8h2z M6 10v4h4v-4z M14 10v4h4v-4z'};
+const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('class','pixel-icon');
+const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',paths[link.label]||'M4 4h16v16H4z');path.setAttribute('fill-rule','evenodd');svg.append(path);a.append(svg,document.createTextNode(link.label));$('social').append(a);}
+$('gate').onclick=()=>{$('gate').hidden=true;$('desktop').hidden=false;if(profile.song){$('audio').src=profile.song;$('audio').play().catch(()=>{});}};
+</script></body></html>
