@@ -2,7 +2,7 @@
 const profile = {
  name: 'bitch',
  bio: 'Personal space',
- about: 'An archive of sounds, visuals, and passing thoughts. I collect the details that most people overlook, finding identity in simplicity and meaning in the in-between. This is my space, curated on my own terms.',
+ about: 'Somewhere between silence and sound A personal archive of fleeting thoughts digital fragments and things left unsaid No noise no explanations — just a space of my own.',
  song: 'song.mp3',
  links: [
   {label:'GitHub',url:'https://github.com/int3xz'},
